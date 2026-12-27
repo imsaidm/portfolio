@@ -56,18 +56,14 @@ export const siteConfig = {
   name: "Said Mustaqim",
   title: "Tech Enthusiast",
   description:
-    "I build things that live on the internet. From pixel-perfect interfaces to intelligent systems — I turn complex problems into elegant solutions.",
+    "I build web applications and automation tools, from storefronts to multiplayer games.",
   social: {
     github: "https://github.com/imsaidm",
     linkedin: "https://www.linkedin.com/in/abdullahsaidmustaqim/",
     instagram: "https://instagram.com/imsaidm",
     tiktok: "https://tiktok.com/@imsaidm",
   },
-  stats: [
-    { label: "Projects Built", value: 50 },
-    { label: "Technologies", value: 20 },
-    { label: "Years Coding", value: 5 },
-  ],
+  stats: [] as { label: string; value: number }[],
 };
 
 export const skills: Skill[] = [
