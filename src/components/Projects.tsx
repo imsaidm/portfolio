@@ -4,6 +4,7 @@ import { motion, useInView, AnimatePresence } from "framer-motion";
 import { useRef, useState, useCallback } from "react";
 import { projects } from "@/data/portfolio";
 import { techIconMap } from "@/data/techIcons";
+const showThumbnails = false;
 
 const filters = [
     { key: "all", label: "All" },
@@ -190,7 +191,7 @@ export default function Projects() {
                                             }}
                                         >
                                             {/* Project image if available */}
-                                            {project.image && (
+                                            {showThumbnails && project.image && (
                                                 <img
                                                     src={project.image}
                                                     alt={project.title}
@@ -201,7 +202,7 @@ export default function Projects() {
                                             )}
 
                                             {/* Decorative grid pattern + tech icons (only when no thumbnail) */}
-                                            {!project.image && (
+                                            {showThumbnails && !project.image && (
                                                 <>
                                                     <div
                                                         className="absolute inset-0 opacity-[0.04]"
