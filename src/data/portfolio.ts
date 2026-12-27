@@ -113,10 +113,8 @@ export const projects: Project[] = [
   {
     id: "epic-rpg",
     title: "Epic RPG Online",
-    description:
-      "Browser MMORPG with real-time Socket.io combat, 6 dungeons, 18+ monsters, crafting, and PvP duels. Built the entire game engine, server-authoritative logic, and pixel art UI solo.",
-    longDescription:
-      "Complete browser-based MMORPG featuring real-time multiplayer via Socket.io, turn-based combat against 18+ monsters, 6 dungeons with boss fights, crafting system, PvP dueling, and a full pixel art UI.",
+    description: "A browser MMORPG with real-time multiplayer, turn-based combat, crafting, and PvP.",
+    longDescription: "Built the game engine, server-authoritative logic, and pixel-art interface for a game with six dungeons and at least 18 monsters.",
     category: ["game", "web"],
     tags: ["Game", "Multiplayer", "Full-Stack"],
     tech: ["Node.js", "Express", "Socket.io", "SQLite", "HTML5", "CSS3", "JavaScript"],
@@ -125,40 +123,33 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    id: "topupcuk",
-    title: "TopupCuk",
-    description:
-      "Live e-commerce platform processing real payments via Tripay. Automated QRIS generation, instant email delivery, and a checkout flow that converts. Currently serving real users.",
-    longDescription:
-      "Full-featured e-commerce platform for digital goods with dynamic payment processing, email-based delivery, and a premium user experience.",
-    category: ["web", "automation"],
-    tags: ["E-Commerce", "Payment", "Full-Stack"],
-    tech: ["Next.js", "Tailwind CSS", "Tripay API", "Resend", "Node.js"],
-    image: "/thumbnails/topupcuk.png",
-    liveUrl: "https://topupcuk.com",
+    id: "deliastore",
+    title: "DeliaStore",
+    description: "A game top-up storefront with account checks, online payments, and order tracking.",
+    longDescription: "Built DeliaStore, a live storefront where customers can find a game, enter account details, choose a region and top-up, pay by QRIS or virtual account, and track their order.",
+    category: ["web"],
+    tags: ["E-Commerce", "Game Top-Up", "Payments"],
+    tech: [],
+    liveUrl: "https://deliastore.id",
     featured: true,
   },
   {
     id: "promovideohub",
     title: "PromoVideoHub",
-    description:
-      "Feed it a product brief, get a polished promo video. AI selects stock footage, composes scenes, adds transitions, and renders — zero manual editing. Built for Upwork clients.",
-    longDescription:
-      "End-to-end video production pipeline with AI-driven content generation, automated rendering, and cloud deployment.",
+    description: "A tool that turns a product brief into a promotional video using stock footage and automated rendering.",
+    longDescription: "The pipeline selects footage, composes scenes and transitions, then renders the video. It combines AI-assisted content generation with FFmpeg and the Pexels API.",
     category: ["web", "ai"],
     tags: ["AI", "Full-Stack", "Video"],
     tech: ["Next.js", "Python", "FFmpeg", "Docker", "Pexels API"],
     image: "/thumbnails/promovideohub.png",
-    githubUrl: "https://github.com/imsaidm/promovideohub",
+
     featured: true,
   },
   {
     id: "openclaw",
     title: "OpenClaw AI Assistant",
-    description:
-      "Self-hosted AI assistant on personal infra, controlled via Telegram. Multi-user, custom personality, full command system — powered by Claude API. My daily driver.",
-    longDescription:
-      "A customizable AI chatbot deployed on personal infrastructure with Telegram as the primary interface, supporting multiple concurrent users.",
+    description: "A self-hosted Telegram assistant with multi-user support, custom personalities, and commands.",
+    longDescription: "Deployed on personal infrastructure and powered by the Claude API, with Telegram as the interface for multiple concurrent users.",
     category: ["ai", "automation"],
     tags: ["AI", "Bot", "Telegram"],
     tech: ["Node.js", "Claude API", "Telegram API", "Docker"],
@@ -169,10 +160,8 @@ export const projects: Project[] = [
   {
     id: "jobboard",
     title: "Job Board Platform",
-    description:
-      "Full-stack job marketplace: real-time search, smart filtering, applicant tracking, and employer dashboards. React frontend, Node.js API, PostgreSQL — production-grade architecture.",
-    longDescription:
-      "Full-stack job marketplace connecting employers and job seekers with intelligent matching and streamlined application workflows.",
+    description: "A job board with search filters, applicant tracking, and employer dashboards.",
+    longDescription: "Built with React, a Node.js API, and PostgreSQL to connect job seekers and employers through application workflows.",
     category: ["web"],
     tags: ["Full-Stack", "Platform", "CRUD"],
     tech: ["React", "Node.js", "PostgreSQL", "REST API", "Tailwind CSS"],
@@ -183,10 +172,8 @@ export const projects: Project[] = [
   {
     id: "event-platform",
     title: "Event Management Platform",
-    description:
-      "End-to-end event platform: create events, sell tickets via Stripe, manage attendees, and track performance with live analytics.",
-    longDescription:
-      "Enterprise-grade event platform handling the full lifecycle from creation to post-event analytics.",
+    description: "An event platform for creating events, selling tickets, and managing attendees.",
+    longDescription: "Includes Stripe ticket payments and live event analytics, built with Next.js and PostgreSQL.",
     category: ["web"],
     tags: ["Platform", "Full-Stack", "Dashboard"],
     tech: ["Next.js", "TypeScript", "PostgreSQL", "Stripe", "Tailwind CSS"],
