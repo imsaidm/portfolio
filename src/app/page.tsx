@@ -8,18 +8,12 @@ import Education from "@/components/Education";
 import Projects from "@/components/Projects";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import CursorGlow from "@/components/CursorGlow";
-import LoadingScreen from "@/components/LoadingScreen";
-import ScrollCompanionWrapper from "@/components/ScrollCompanionWrapper";
 import ScrollToTop from "@/components/ScrollToTop";
 
 export default function Home() {
   return (
     <>
-      <LoadingScreen />
-      <CursorGlow />
       <ScrollToTop />
-      <ScrollCompanionWrapper />
       <div className="noise-overlay" />
       <Navbar />
       <main className="relative z-10">
